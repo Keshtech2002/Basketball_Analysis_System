@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+runs/detect/*
+models/*.pt
+yolov8x.pt
+
+.vscode/*.db
+.vscode/*.db-*
+.vscode/*.lock
